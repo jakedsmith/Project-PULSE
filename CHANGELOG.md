@@ -9,6 +9,12 @@ shown in the bottom right corner of PULSE.
 
 Versions 0.1.0 to 0.6.0 were numbered afterwards, so PULSE itself showed v0.1.0 for all of them.
 
+## 0.14.2 (2026-12-30)
+
+- While a quick scan runs, "Scan for threats" on the Response page shows the heartbeat from the
+  PULSE logo, moving until Defender is done. With animations off, or while you play a game, the
+  line stays still
+
 ## 0.14.1 (2026-12-30)
 
 - "Check for updates" in Settings now finds new versions. In 0.13.0 and 0.14.0 it looked for them
