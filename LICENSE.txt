@@ -1,0 +1,45 @@
+PULSE LICENSE TERMS
+
+Copyright (c) 2026 jakedsmith. All rights reserved.
+
+PULSE is free to use, but it is not open source. These terms cover the PULSE
+app, its public page on GitHub, and everything on that page, except the
+software made by others that section 4 describes.
+
+1. WHAT YOU MAY DO
+   You may download, install and use PULSE for free on computers that you own
+   or are allowed to manage.
+
+2. WHAT YOU MAY NOT DO
+   Without written permission from the copyright holder, you may not:
+   - sell, rent, republish or hand out copies of PULSE. Share the link to its
+     GitHub page instead;
+   - change PULSE, or make or share something based on it;
+   - take PULSE apart to get at its source code, except where the law or
+     section 4 allows it;
+   - remove these terms or the copyright notice, or present PULSE as your own.
+
+3. OWNERSHIP
+   You get permission to use PULSE. You do not get ownership of PULSE, its
+   code, its design or its name. All rights not given here are reserved.
+
+4. SOFTWARE MADE BY OTHERS
+   PULSE includes software and fonts made by others, among them Qt, PySide6
+   and Python. Each comes under its own license, listed in
+   THIRD-PARTY-NOTICES.txt, and nothing in these terms limits the rights those
+   licenses give you. In particular, you may replace the Qt and PySide6
+   libraries in PULSE's folder with your own modified versions, and you may
+   reverse engineer PULSE as needed to debug such modifications.
+
+5. NO WARRANTY
+   PULSE is provided "as is", without warranty of any kind. It helps you look
+   after a PC, but it cannot promise to find or stop every threat, and it does
+   not replace antivirus software or backups.
+
+6. LIABILITY
+   As far as the law allows, the copyright holder is not liable for any loss
+   or damage that comes from using PULSE or from not being able to use it.
+
+7. ENDING
+   This permission ends if you break these terms. You must then stop using
+   PULSE and delete your copies.
