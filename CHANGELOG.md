@@ -9,6 +9,11 @@ shown in the bottom right corner of PULSE.
 
 Versions 0.1.0 to 0.6.0 were numbered afterwards, so PULSE itself showed v0.1.0 for all of them.
 
+## 0.14.1 (2026-12-30)
+
+- "Check for updates" in Settings now finds new versions. In 0.13.0 and 0.14.0 it looked for them
+  in the wrong place on GitHub, so those versions need this one installed by hand once
+
 ## 0.14.0 (2026-12-30)
 
 - PULSE now starts to support Debian and Ubuntu. This is an early version without a download of

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="Version 0.14.0" src="https://img.shields.io/badge/Version-0.14.0-00FF88?style=for-the-badge&labelColor=050B0A"></a>
+  <a href="CHANGELOG.md"><img alt="Version 0.14.1" src="https://img.shields.io/badge/Version-0.14.1-00FF88?style=for-the-badge&labelColor=050B0A"></a>
   <img alt="Platform: Windows 11" src="https://img.shields.io/badge/Windows%2011-050B0A?style=for-the-badge&labelColor=050B0A&color=00A86B">
   <img alt="Python 3.11 or newer" src="https://img.shields.io/badge/Python-3.11%2B-1F9E8F?style=for-the-badge&labelColor=050B0A">
   <img alt="Interface: PySide6" src="https://img.shields.io/badge/UI-PySide6-2787C9?style=for-the-badge&labelColor=050B0A">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Latest version: v0.14.0</b> &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new</a>
+  <b>Latest version: v0.14.1</b> &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new</a>
 </p>
 
 <p align="center">
